@@ -14,11 +14,14 @@ Menjual barang fisik dan digital dengan pembayaran otomatis.
 
 1. Daftar, masuk, keluar.
 2. Daftar barang (fisik dan digital), bisa dilihat tanpa login.
-3. Keranjang, boleh campur fisik dan digital.
+3. Keranjang disimpan di database, boleh campur fisik dan digital.
+   Wajib login; kalau belum, diarahkan ke masuk/daftar.
 4. Checkout, wajib login. Alamat wajib jika ada barang fisik.
 5. Bayar lewat popup Midtrans Snap.
 6. Riwayat dan detail pesanan: status, log waktu, alamat, resi, link download.
-7. Halaman admin: daftar pesanan, proses, input resi dan/atau link.
+7. Halaman admin:
+   - Kelola barang: tambah, ubah, aktif/nonaktifkan.
+   - Pesanan: daftar, proses, input resi (fisik) dan link per barang digital.
 
 ## Status pesanan
 
@@ -39,8 +42,8 @@ Batas bayar 24 jam.
 
 ## Belum dibuat
 
-Stok, ongkir otomatis, tracking, voucher, upload file, lupa password,
-kelola barang lewat admin (isi lewat phpMyAdmin).
+Stok, ongkir otomatis, tracking, voucher, upload file (gambar barang
+pakai URL), lupa password.
 
 ## Kriteria selesai
 
